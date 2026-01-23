@@ -1,70 +1,70 @@
 # Org Design Skill for Claude Code
 
-A Claude Code skill for organizational design analysis, diagnosis, and intervention planning. Works with a structured workspace to help you systematically analyze team structures, diagnose dysfunction, and design interventions.
+A Claude Code skill that analyzes organizational design inputs and produces actionable recommendations. You bring the workspace with your research; Claude synthesizes it into a recommendation.
 
-## What This Skill Does
-
-When activated, this skill helps Claude analyze and advise on:
-
-- **Team structures** — reporting relationships, team boundaries, span of control
-- **Coordination mechanisms** — how teams work together, handoff design, dependency management
-- **Decision rights** — who decides what, RACI frameworks, escalation paths
-- **Role clarity** — accountability gaps/overlaps, authority matching
-- **Organizational dysfunction** — diagnosing root causes of common problems
-
-The skill integrates two complementary traditions:
-- **Structuralist**: The formal architecture (boxes, lines, decision rights)
-- **Mutualist**: The human dynamics (culture, trust, relationships, development)
-
-## The Workspace Approach
-
-This skill is designed to work with a structured folder system that organizes your org design work. Think of it as a case file for your organizational analysis.
-
-### Workspace Structure
+## How It Works
 
 ```
-your-project/
-├── benchmarks/           # External examples and case studies
-│   └── *.md             # Each benchmark in its own file
-├── interview-notes/      # Stakeholder interviews
-│   └── {person-name}.md # One file per person interviewed
-├── identified-problems/  # Diagnosed issues
-│   └── *.md             # Each problem in its own file
-├── role-definitions/     # Current or proposed roles
-│   └── *.md             # Each role in its own file
-├── solutions/            # Interventions under consideration
-│   └── *.md             # Each solution in its own file
+You populate workspace folders    →    Claude reads & analyzes    →    Claude writes recommendation.md
+     (inputs)                              (synthesis)                      (output)
+```
+
+1. **You gather inputs** — Interview stakeholders, collect metrics, research benchmarks, document problems you've observed
+2. **You organize into workspace folders** — Put each input in the appropriate folder
+3. **Claude analyzes** — Reads all inputs, triangulates findings, identifies root causes
+4. **Claude produces recommendation.md** — A structured recommendation document with full traceability to your inputs
+
+## Workspace Structure
+
+Bring a workspace with some or all of these folders populated:
+
+```
+your-workspace/
+├── benchmarks/           # External examples you've researched
+│   └── *.md
+├── interview-notes/      # Notes from stakeholder conversations
+│   └── {person-name}.md
+├── identified-problems/  # Issues you've already spotted
+│   └── *.md
+├── role-definitions/     # Current roles in the org
+│   └── *.md
+├── solutions/            # Interventions you're considering
+│   └── *.md
 ├── outputs/              # What the group produces
-│   └── *.md             # Deliverables, artifacts, services
-└── outcomes-data/        # Quantitative data
-    └── *.csv            # Business metrics, people analytics
+│   └── *.md
+├── outcomes-data/        # Metrics and analytics
+│   └── *.csv
+└── recommendation.md     # ← CLAUDE CREATES THIS
 ```
 
-### Why This Structure?
+Not every folder needs content. Work with what you have — Claude will note gaps and work with available inputs.
 
-**Separation of concerns.** Interview notes are raw data. Identified problems are synthesized insights. Solutions are proposed interventions. Keeping them separate lets Claude (and you) reason clearly about what you know vs. what you've concluded vs. what you're considering.
+## Input Folders
 
-**Traceability.** Solutions link back to problems. Problems link back to interview evidence. This creates an audit trail for your recommendations.
+| Folder | What to Put Here | Example Files |
+|--------|------------------|---------------|
+| `benchmarks/` | How other companies solved similar problems, industry patterns, research | `spotify-squads.md`, `amazon-two-pizza.md` |
+| `interview-notes/` | Raw notes from conversations with stakeholders (one file per person) | `sarah-chen.md`, `marcus-johnson.md` |
+| `identified-problems/` | Issues you've already identified or suspect | `decision-paralysis.md`, `handoff-failures.md` |
+| `role-definitions/` | Current role descriptions in the org being analyzed | `tech-lead.md`, `product-manager.md` |
+| `solutions/` | Interventions you're already considering | `add-tpm-role.md`, `restructure-pods.md` |
+| `outputs/` | What this team/org produces (products, services, deliverables) | `api-platform.md`, `customer-reports.md` |
+| `outcomes-data/` | Quantitative data: business metrics, people analytics, operational data | `turnover.csv`, `cycle-time.csv` |
 
-**Iteration.** As you learn more, you add files. Problems get refined. Solutions evolve. The workspace grows with your understanding.
+## Output: recommendation.md
 
-**Collaboration.** Share the workspace with others. They can see your evidence, challenge your diagnoses, propose alternatives.
+Claude produces a structured recommendation document:
 
-### Folder Details
+- **Executive Summary** — Key findings, primary recommendation, expected impact
+- **Current State Assessment** — What the org produces, how it's structured, what the data shows
+- **Diagnosis** — Validated problems, newly identified problems, root cause analysis
+- **Options Considered** — Multiple options evaluated (including any from your `solutions/` folder)
+- **Recommendation** — Primary recommendation, implementation approach, success metrics, risks
+- **Appendix** — Evidence summary with links to source files, benchmark applicability
 
-| Folder | Purpose | Example Files |
-|--------|---------|---------------|
-| `benchmarks/` | External patterns and case studies to draw from | `spotify-squad-model.md`, `amazon-two-pizza-teams.md` |
-| `interview-notes/` | Raw notes from stakeholder conversations | `sarah-chen-pm.md`, `marcus-johnson-eng-lead.md` |
-| `identified-problems/` | Synthesized issues with evidence and root causes | `unclear-decision-rights.md`, `handoff-failures.md` |
-| `role-definitions/` | Current or proposed role descriptions | `tech-lead.md`, `product-manager.md` |
-| `solutions/` | Candidate interventions being evaluated | `add-tpm-role.md`, `restructure-to-pods.md` |
-| `outputs/` | What the team/org produces | `api-endpoints.md`, `customer-reports.md` |
-| `outcomes-data/` | Quantitative metrics (CSV format) | `turnover-by-team.csv`, `cycle-time.csv` |
+Every claim traces back to evidence in your workspace files.
 
 ## Installation
-
-### For Claude Code Users
 
 1. Clone this repo:
    ```bash
@@ -77,122 +77,115 @@ your-project/
    cp -r Org-Design/* ~/.claude/skills/org-design/
    ```
 
-3. The skill activates automatically when you discuss org design topics.
+3. The skill activates when you discuss org design topics.
 
-### Skill Directory Structure
+## Usage
 
-```
-~/.claude/skills/org-design/
-├── SKILL.md                           # Main skill definition
-└── references/
-    ├── structural-patterns.md         # Team topologies, coordination, decisions
-    └── diagnostic-patterns.md         # Common dysfunctions and fixes
-```
-
-## Getting Started
-
-### Option 1: Start Fresh
-
-Ask Claude to help set up a workspace:
-
-> "I need to analyze my platform engineering org. Help me set up an org design workspace."
-
-Claude will create the folder structure and can guide you through what to capture.
-
-### Option 2: Add to Existing Work
-
-If you already have notes and documents, ask Claude to help organize them:
-
-> "I have interview notes in this folder. Help me structure them for org design analysis."
-
-### Option 3: Quick Diagnosis
-
-You don't need a full workspace for quick questions. The skill works with or without the workspace:
-
-> "Decisions take forever in my org. What's usually causing that?"
-
-The workspace becomes valuable when you're doing deeper, sustained analysis.
-
-## Usage Examples
-
-### Workspace-Based Analysis
+Navigate to your workspace folder and ask Claude to analyze:
 
 ```
-"Read through the interview notes and identify common themes"
+cd ~/projects/platform-team-reorg
 
-"Based on the identified problems, what solutions should we consider?"
+"Analyze this org design workspace and create a recommendation"
 
-"Does the turnover data in outcomes-data/ support the hypothesis in identified-problems/accountability-gaps.md?"
+"Read through the inputs and tell me what you see before writing the recommendation"
 
-"Create a problem file for what I'm seeing with the platform team"
-
-"How does our situation compare to the Spotify model in benchmarks?"
+"Focus especially on the coordination problems mentioned in the interviews"
 ```
 
-### General Org Design Questions
+## Input File Suggestions
 
+You can structure your input files however works for you, but here are suggested formats:
+
+### Interview Notes (`interview-notes/sarah-chen.md`)
+```markdown
+# Sarah Chen
+
+**Role**: Senior Product Manager
+**Date**: 2024-01-15
+
+## Current State
+How they describe how things work...
+
+## Pain Points
+What frustrates them...
+
+## What Good Looks Like
+Their vision of success...
+
+## Key Quotes
+"We spend more time in meetings about the work than doing the work..."
 ```
-"We have three teams that constantly step on each other's toes. How should I think about this?"
 
-"My team is in too many meetings. What's usually causing that?"
+### Identified Problems (`identified-problems/decision-paralysis.md`)
+```markdown
+# Decision Paralysis
 
-"I need to design a new team structure for a product org of 30 people"
+## Symptoms
+- Product decisions require 5+ stakeholder sign-offs
+- Average time from proposal to decision: 3 weeks
 
-"What's a good framework for thinking about reorgs?"
+## Evidence
+- Mentioned by Sarah Chen, Marcus Johnson, Lisa Park
+- Decision log shows 47% of decisions reopened at least once
 
-"Help me write a RACI for our release process"
+## Suspected Root Cause
+Unclear decision rights; no single owner for product direction
+```
+
+### Benchmarks (`benchmarks/spotify-squads.md`)
+```markdown
+# Spotify Squad Model
+
+## Context
+~2012-2015, engineering org of 250+
+
+## Structure
+Autonomous squads (6-12 people), tribes, chapters, guilds
+
+## What Worked
+Team autonomy, fast shipping, strong engineering culture
+
+## Limitations
+Coordination overhead, worked better in early days
+
+## Applicability
+Good for: autonomous feature teams. Poor fit for: heavy platform dependencies
+```
+
+### Outcomes Data (`outcomes-data/cycle-time.csv`)
+```csv
+team,q1_2023,q2_2023,q3_2023,q4_2023
+platform,14,18,22,25
+product-a,8,9,8,10
+product-b,12,11,14,16
 ```
 
 ## What's Included
 
-### Core Framework
-- **Two traditions** — Structuralist (architecture) + Mutualist (dynamics)
-- **Diagnostic questions** — Systematic prompts for structure and dynamics issues
-- **Symptom-to-pattern mapping** — Common problems and their root causes
-- **Intervention principles** — Guidelines for designing changes
+### Skill Definition
+- Workspace input/output model
+- Reading order and synthesis process
+- Recommendation document template
+- Core org design frameworks
 
 ### Reference Patterns
-- **Structural Patterns**: Team topologies (stream-aligned, platform, enabling, complicated-subsystem), coordination mechanisms (lightweight to heavy), decision frameworks (RACI, decision rights matrix), role design patterns
-- **Diagnostic Patterns**: Accountability dysfunctions, coordination dysfunctions, decision dysfunctions, growth dysfunctions — each with signatures and fixes
+- **Structural Patterns** (`references/structural-patterns.md`): Team topologies, coordination mechanisms, decision frameworks, role design
+- **Diagnostic Patterns** (`references/diagnostic-patterns.md`): Accountability dysfunctions, coordination dysfunctions, decision dysfunctions, growth dysfunctions
 
-### File Templates
-The skill includes templates for all workspace file types, so Claude can create properly structured:
-- Problem definitions with evidence and root cause analysis
-- Solution proposals with tradeoffs and implementation requirements
-- Role definitions with accountabilities and decision rights
-- Interview notes with structured sections
-- Benchmark summaries with applicability guidance
+## The Framework
 
-## Workflow Example
+The skill integrates two traditions of organizational design:
 
-Here's how a typical engagement might flow:
+**Structuralist** — The formal architecture: reporting lines, team boundaries, role definitions, decision rights, information flows
 
-1. **Setup** — Create workspace, define what org/team you're analyzing
-2. **Discovery** — Conduct interviews, capture in `interview-notes/`
-3. **Synthesis** — Extract problems to `identified-problems/`, linking to evidence
-4. **Research** — Add relevant benchmarks to `benchmarks/`
-5. **Data** — Gather metrics into `outcomes-data/` CSVs
-6. **Options** — Develop candidate solutions in `solutions/`
-7. **Recommendation** — Synthesize findings into recommendation tied to evidence
+**Mutualist** — The human dynamics: culture, trust, psychological safety, team dynamics, development
 
-Claude can help at every stage — from structuring interview questions to synthesizing across all your files to evaluating solution tradeoffs.
-
-## Tips
-
-- **One file per thing.** One problem per file. One solution per file. One person's interview per file. This keeps things modular.
-- **Link across files.** Reference `../interview-notes/sarah-chen.md` when citing evidence. This creates traceability.
-- **Don't aim for completeness.** Start with what you know. Claude helps identify gaps.
-- **Iterate.** Problems get refined. Solutions evolve. The workspace is living documentation.
+Structure without culture creates bureaucracy. Culture without structure creates chaos. Effective recommendations address both.
 
 ## Contributing
 
 Found a pattern that's missing? Have a better framework? PRs welcome.
-
-Ideas for contributions:
-- New diagnostic patterns
-- Industry-specific benchmarks
-- Additional structural patterns
-- Improved templates
 
 ## License
 
