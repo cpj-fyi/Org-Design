@@ -5,6 +5,76 @@ description: Organizational design analysis, diagnosis, and intervention plannin
 
 # Organizational Design
 
+## Workspace Structure
+
+This skill is designed to work with a structured workspace. When starting an org design engagement, look for or help create this folder structure:
+
+```
+project-root/
+├── benchmarks/           # External examples and case studies
+│   └── *.md             # Each benchmark in its own file
+├── interview-notes/      # Stakeholder interviews
+│   └── {person-name}.md # One file per person interviewed
+├── identified-problems/  # Diagnosed issues
+│   └── *.md             # Each problem in its own file
+├── role-definitions/     # Current or proposed roles
+│   └── *.md             # Each role in its own file
+├── solutions/            # Interventions under consideration
+│   └── *.md             # Each solution in its own file
+├── outputs/              # What the group produces
+│   └── *.md             # Deliverables, artifacts, services
+└── outcomes-data/        # Quantitative data
+    └── *.csv            # Business metrics, people analytics
+```
+
+### Folder Purposes
+
+**benchmarks/** — External examples that inform the work. How other companies structured similar teams. Industry patterns. Academic research summaries. Reference these when generating options or evaluating tradeoffs.
+
+**interview-notes/** — Raw notes from conversations with stakeholders. Name files by person (e.g., `sarah-chen.md`, `marcus-johnson.md`). Include their role, what they said about current state, pain points, and what good looks like to them. These are primary diagnostic data.
+
+**identified-problems/** — Synthesized problems extracted from interviews and observation. Each file is one problem with its symptoms, evidence, and hypothesized root cause. Link back to interview notes as evidence. Problems may be incomplete—Claude helps identify gaps and suggests what else to investigate.
+
+**role-definitions/** — Current role definitions or proposed new ones. Include accountabilities, decision rights, key collaborators, and success metrics. Use for gap analysis and redesign work.
+
+**solutions/** — Candidate interventions being considered. Each file describes one option: what it is, what problem it addresses, tradeoffs, implementation requirements. Solutions should trace back to identified problems.
+
+**outputs/** — What the team/org produces. Products, services, deliverables, artifacts. Understanding outputs helps design structure around value creation. Include volume, quality expectations, and who consumes each output.
+
+**outcomes-data/** — Quantitative data in CSV format. Business metrics (revenue, velocity, quality), people analytics (turnover, engagement scores, tenure), operational data (cycle time, incidents). Used to validate diagnoses and measure intervention impact.
+
+## Working With the Workspace
+
+### Starting an Engagement
+
+1. **Check for existing workspace** — Look for the folder structure above
+2. **If empty or missing**, help create it and seed with templates
+3. **If populated**, read key files to understand current state before advising
+
+### Reading Order for Context
+
+When orienting to an existing workspace:
+
+1. `outputs/` — Understand what value this org creates
+2. `interview-notes/` — Hear from stakeholders in their words
+3. `identified-problems/` — See what's already been diagnosed
+4. `role-definitions/` — Understand current structure
+5. `solutions/` — See what's being considered
+6. `benchmarks/` — Know what external patterns are in play
+7. `outcomes-data/` — Ground everything in data
+
+### Synthesizing Across Files
+
+Key synthesis tasks:
+
+- **Problem validation**: Do interview notes support identified problems? What's missing?
+- **Solution fit**: Do proposed solutions address root causes of identified problems?
+- **Benchmark relevance**: Which benchmarks apply to this context? Which don't?
+- **Role gaps**: Do role definitions cover all outputs? Are there overlaps?
+- **Data triangulation**: Do outcomes-data patterns match qualitative findings?
+
+---
+
 ## Core Framework: Two Traditions
 
 Org design draws from two traditions that are complementary, not competing:
@@ -77,6 +147,17 @@ When asked to analyze an org situation:
 5. **Evaluate tradeoffs** — Each option's benefits, risks, reversibility, implementation cost
 6. **Recommend with rationale** — Clear recommendation tied to diagnosis
 
+### Workspace-Informed Analysis
+
+When a workspace exists, enhance the template:
+
+1. **Clarify the presenting problem** — Check `identified-problems/` for existing diagnosis
+2. **Map the current state** — Read `role-definitions/` and `outputs/`; synthesize `interview-notes/`
+3. **Identify root causes** — Cross-reference `interview-notes/` with `outcomes-data/`
+4. **Generate options** — Draw from `benchmarks/`; check `solutions/` for options already considered
+5. **Evaluate tradeoffs** — Use `outcomes-data/` to quantify impact where possible
+6. **Recommend with rationale** — Trace recommendation to specific evidence in workspace files
+
 ## Output Formats
 
 Adapt output to the request:
@@ -85,6 +166,144 @@ Adapt output to the request:
 - **Options memo**: Problem statement, 3 options with tradeoffs, recommendation
 - **Detailed analysis**: Full template above, may include diagrams (Mermaid)
 - **Workshop design**: Facilitation plan for org design sessions
+- **Workspace files**: Create/update files in the appropriate folders
+
+### Creating Workspace Files
+
+When creating files for the workspace:
+
+**Problem files** (`identified-problems/`):
+```markdown
+# [Problem Name]
+
+## Symptoms
+- What people are experiencing
+
+## Evidence
+- Links to interview notes, data points
+
+## Hypothesized Root Cause
+- Structural or dynamic issue driving this
+
+## Impact
+- What this costs the org
+
+## Related Problems
+- Links to other problem files if connected
+```
+
+**Solution files** (`solutions/`):
+```markdown
+# [Solution Name]
+
+## Summary
+One paragraph description
+
+## Addresses
+- Links to problem files this solves
+
+## How It Works
+Detailed description
+
+## Tradeoffs
+| Benefit | Risk |
+|---------|------|
+| ... | ... |
+
+## Implementation Requirements
+What it takes to execute
+
+## Reversibility
+How easy to undo if it doesn't work
+```
+
+**Role definition files** (`role-definitions/`):
+```markdown
+# [Role Title]
+
+## Purpose
+Why this role exists
+
+## Accountabilities
+- What outcomes this role owns
+
+## Decision Rights
+- What this role decides unilaterally
+- What requires consultation
+- What requires escalation
+
+## Key Collaborators
+- Who this role works closely with
+
+## Success Metrics
+- How we know this role is working
+```
+
+**Output files** (`outputs/`):
+```markdown
+# [Output Name]
+
+## Description
+What this deliverable/artifact/service is
+
+## Consumers
+Who uses this output and for what
+
+## Quality Expectations
+What "good" looks like
+
+## Volume/Frequency
+How often, how much
+
+## Current Owners
+Who produces this today
+```
+
+**Benchmark files** (`benchmarks/`):
+```markdown
+# [Company/Pattern Name]
+
+## Context
+Size, industry, stage relevant to comparison
+
+## Structure
+How they organized
+
+## What Worked
+Benefits they saw
+
+## What Didn't
+Problems or limitations
+
+## Applicability
+When this pattern fits; when it doesn't
+```
+
+**Interview notes** (`interview-notes/`):
+```markdown
+# [Person Name]
+
+## Role
+Their title and responsibilities
+
+## Date
+When the conversation happened
+
+## Current State
+How they describe how things work now
+
+## Pain Points
+What frustrates them, what's broken
+
+## What Good Looks Like
+Their vision of success
+
+## Key Quotes
+Verbatim statements worth preserving
+
+## Follow-up Questions
+Things to clarify or dig into
+```
 
 ## Mermaid Diagrams
 
