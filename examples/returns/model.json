@@ -1,0 +1,19 @@
+{
+  "as_of": "2026-04-30",
+  "currency": "USD",
+  "people": {
+    "p1": {"team":"Operations","manager":null,"work":{"oversight":100},"cost":140000,"source":"R1"},
+    "p2": {"team":"Service","manager":"p1","work":{"returns":60,"delivery":40},"cost":90000,"source":"R2"},
+    "p3": {"team":"Service","manager":"p2","work":{"returns":100},"cost":70000,"source":"R3"},
+    "p4": {"team":"Finance","manager":"p1","work":{"returns":20,"audit":80},"cost":110000,"source":"R4"},
+    "p5": {"team":"Finance","manager":"p4","work":{"returns":40,"audit":60},"cost":90000,"source":"R5"}
+  },
+  "rights": {
+    "standard_refund": {"decides":"Finance","source":"C1"},
+    "exception_refund": {"decides":"Finance","source":"C1"}
+  },
+  "options": {
+    "delegate": {"proposal":"A","rights":{"standard_refund":{"decides":"Service"}}},
+    "embed": {"proposal":"B","people":{"p5":{"team":"Service","manager":"p2","work":{"returns":80,"audit":20}}}}
+  }
+}

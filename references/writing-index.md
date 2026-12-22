@@ -1,0 +1,216 @@
+# Writing index
+
+Links from [Everything](https://www.cpj.fyi/everything/), in archive order. The two topic hints are automatic word-frequency cues for finding material. A mention can belong to a guest or a quoted source. Read the original before attributing a view. Short video entries index the surrounding text only.
+
+- [The Open Organization Alliance Standard](https://www.cpj.fyi/radar/the-open-organization-alliance-standard/)  structure, software
+- [Changing with AI](https://www.cpj.fyi/radar/changing-with-ai/)  software, teams
+- [Knowledge factories, the shape of work, and the shape of the firm](https://www.cpj.fyi/radar/knowledge-factories-the-shape-of-work-and-the-shape-of-the-firm/)  software, teams
+- [Nike: Running it back?](https://www.cpj.fyi/radar/nike-running-it-back/)  structure, strategy
+- [What's the deal with Software Factories?](https://www.cpj.fyi/radar/whats-the-deal-with-software-factories/)  software, authority
+- [Podcast: Self-organization as recursive self-improvement](https://www.cpj.fyi/radar/podcast-self-organization-as-recursive-self-improvement/)  teams, structure
+- [The radiologist will see you now](https://www.cpj.fyi/radar/the-radiologist-will-see-you-now/)  time, software
+- [The purpose of hierarchy is autonomy](https://www.cpj.fyi/essays/the-purpose-of-hierarchy-is-autonomy/)  authority, structure
+- [OD News: October 21st](https://www.cpj.fyi/radar/od-news-october-21st/)  software, teams
+- [Podcast: Creativity thrives on explicit contracts](https://www.cpj.fyi/radar/podcast-creativity-thrives-on-explicit-contracts/)  structure, authority
+- [What’s an OS worth?](https://www.cpj.fyi/radar/what-s/)  strategy, software
+- [Five OD Things N° 15](https://www.cpj.fyi/five-things/five-od-things-15/)  time, software
+- [Design Briefs N° 2](https://www.cpj.fyi/radar/design-briefs-2/)  time, structure
+- [Reducing micro-teams at Uber](https://www.cpj.fyi/radar/reducing-micro-teams-at-uber/)  teams, structure
+- [UPS reorganizes...around a network?](https://www.cpj.fyi/radar/ups-reorganizes-around-a-network/)  strategy, structure
+- [Make room for maintenance](https://www.cpj.fyi/radar/make-room-for-maintenance/)  time, authority
+- [Project OT: Okay, Transformation?](https://www.cpj.fyi/radar/project-ot-okay-transformation/)  software, structure
+- [AI can redesign a job without doing any of it](https://www.cpj.fyi/radar/ai-can-redesign-a-job-without-doing-any-of-it/)  time, software
+- [Divisions Are Companies in Waiting](https://www.cpj.fyi/radar/divisions-are-companies-in-waiting/)  structure, strategy
+- [The Fabricated Front](https://www.cpj.fyi/radar/the-fabricated-front/)  software, teams
+- [Target reallocates from center to edge](https://www.cpj.fyi/radar/target-reallocates-from-center-to-edge/)  time, structure
+- [The first jobs eliminated by AI might be empty](https://www.cpj.fyi/radar/the-first-jobs-eliminated-by-ai-might-be-empty/)  software, learning
+- [Openness drives profitability](https://www.cpj.fyi/radar/openness-drives-profitability/)  strategy, structure
+- [Two Camps](https://www.cpj.fyi/essays/two-camps/)  structure, authority
+- [Five OD Things N° 14](https://www.cpj.fyi/five-things/five-od-things-14/)  time, teams
+- [37signals writes the manual for having fewer managers](https://www.cpj.fyi/radar/37signals-writes-the-manual-for-having-fewer-managers/)  structure, time
+- [Why can't we have nice things?](https://www.cpj.fyi/radar/why-cant-we-have-nice-things/)  time, software
+- [AI transformation is a workflow problem](https://www.cpj.fyi/radar/ai-transformation-is-a-workflow-problem/)  software, time
+- [From Hierarchy to Intelligence: Round 1](https://www.cpj.fyi/radar/from-hierarchy-to-intelligence-round-1/)  software, authority
+- [Cursor treats every hire like an executive search](https://www.cpj.fyi/radar/cursor-treats-every-hire-like-an-executive-search/)  structure, software
+- [Conditions for Good Design](https://www.cpj.fyi/radar/conditions-for-good-design/)  strategy, authority
+- [Google separates the scientist from the operator](https://www.cpj.fyi/radar/google-separates-the-scientist-from-the-operator/)  authority, structure
+- [When Everyone Delayers at Once](https://www.cpj.fyi/radar/when-everyone-delayers-at-once/)  structure, strategy
+- [The Pushback Clock](https://www.cpj.fyi/radar/the-pushback-clock/)  time, structure
+- [Learning to Branch](https://www.cpj.fyi/radar/learning-to-branch/)  authority, structure
+- [Regarding Platforms](https://www.cpj.fyi/posts/regarding-platforms/)  structure, presentation
+- [Changelog: New Images, Search](https://www.cpj.fyi/posts/changelog-new-images-search/)  strategy, time
+- [Permission to Move](https://www.cpj.fyi/posts/permission-to-move/)  teams, structure
+- [The End of Role Clarity](https://www.cpj.fyi/essays/the-end-of-role-clarity/)  structure, teams
+- [Good Design is Good Will](https://www.cpj.fyi/radar/good-design-is-good-will/)  authority, structure
+- [Nestlé Is Eating Itself (On Purpose)](https://www.cpj.fyi/radar/nestle-is-eating-itself-on-purpose/)  strategy, structure
+- [Five OD Things N° 13](https://www.cpj.fyi/five-things/five-od-things-13/)  software, structure
+- [Company as Code](https://www.cpj.fyi/radar/company-as-code/)  structure, authority
+- [Survey on Hidden Patterns](https://www.cpj.fyi/radar/survey-on-hidden-patterns/)  structure, teams
+- [Design Feeling](https://www.cpj.fyi/radar/design-feeling/)  structure, learning
+- [When It Starts Feeling Like a Video Game](https://www.cpj.fyi/essays/when-it-starts-feeling-like-a-video-game/)  time, software
+- [The New Five Forces](https://www.cpj.fyi/radar/the-new-five-forces/)  structure, strategy
+- [A City Is Not a Computer: Other Urban Intelligences](https://www.cpj.fyi/radar/a-city-is-not-a-computer-other-urban-intelligences/)  learning, time
+- [INSEAD: AI Changes the Org Chart](https://www.cpj.fyi/radar/insead-ai-changes-the-org-chart/)  learning, software
+- [The Decision Bottleneck](https://www.cpj.fyi/radar/the-decision-bottleneck/)  authority, software
+- [Structure Is Not Organization](https://www.cpj.fyi/radar/structure-is-not-organization/)  structure, strategy
+- [Divisions as Differentiators](https://www.cpj.fyi/radar/divisions-as-differentiators/)  strategy, structure
+- [The Unbundling of the CFO at Coke](https://www.cpj.fyi/radar/the-unbundling-of-the-cfo-at-coke/)  software, strategy
+- [Great Leaders are Great Followers](https://www.cpj.fyi/radar/great-leaders-are-great-followers/)  authority, structure
+- [Anthropic’s AI constitution is an exercise in rule-of-law governance](https://www.cpj.fyi/radar/anthropics-ai-constitution-is-an-exercise-in-rule-of-law-governance/)  authority, software
+- [Enterprise AI is getting stuck on people](https://www.cpj.fyi/radar/enterprise-ai-is-getting-stuck-on-people/)  software, time
+- [AI and Obsolescence: Anthropic Research](https://www.cpj.fyi/radar/ai-and-obsolescence-anthropic-research/)  software, teams
+- [Introducing ccccharter](https://www.cpj.fyi/radar/introducing-ccccharter/)  teams, authority
+- [The Hidden Patterns Gift Guide](https://www.cpj.fyi/posts/the-hidden-patterns-gift-guide/)  learning, time
+- [Five OD Things N° 12](https://www.cpj.fyi/five-things/five-od-things-12/)  software, structure
+- [Five OD Things Nº 11](https://www.cpj.fyi/five-things/five-od-things-11/)  software, structure
+- [Super Performance](https://www.cpj.fyi/essays/super-performance/)  teams, structure
+- [Hidden Patterns is Open for Pre-Order](https://www.cpj.fyi/posts/hidden-patterns-is-open-for-pre-order/)  teams, time
+- [The Changemaker's Skills Maturity Matrix](https://www.cpj.fyi/radar/the-changemakers-skills-maturity-matrix-2/)  strategy, structure
+- [Five Org Design Things N° 10](https://www.cpj.fyi/five-things/five-org-design-things-10/)  strategy, time
+- [Five Creativity Things](https://www.cpj.fyi/five-things/five-creativity-things/)  time, structure
+- [How to Combine Pace Layers, Org Design, and Strategy](https://www.cpj.fyi/posts/how-to-combine-pace-layers-org-design-and-strategy/)  time, structure
+- [Five Org Design Things N° 9](https://www.cpj.fyi/five-things/five-org-design-things-9/)  structure, teams
+- [How to Eliminate Slippery Decisions](https://www.cpj.fyi/posts/how-to-eliminate-slippery-decisions/)  authority, teams
+- [High-quality mission: necessary but not sufficient](https://www.cpj.fyi/essays/high-quality-mission-necessary-but-not-sufficient/)  teams, strategy
+- [How to Fix Your Prioritization Problem](https://www.cpj.fyi/posts/prioritize-better-with-strategy/)  strategy, presentation
+- [How to Improve Team Performance](https://www.cpj.fyi/posts/how-to-improve-team-performance/)  teams, structure
+- [Most Teams are Low Performing](https://www.cpj.fyi/posts/most-teams-are-low/)  teams
+- [Repeatable Workshop Methods](https://www.cpj.fyi/posts/repeatable-workshop-methods/)  presentation, teams
+- [Use DICE instead of RACI (Video)](https://www.cpj.fyi/posts/use-dice-instead-of-raci-video/)  authority, structure
+- [10x Productivity with Team Structure](https://www.cpj.fyi/posts/10x-productivity-with-team-structure/)  structure, teams
+- [Kotter v. Prosci v. Lippitt-Knoster](https://www.cpj.fyi/posts/kotter-v-prosci-v-lippitt-knoster/)
+- [Why Nothing Gets Done Around Here](https://www.cpj.fyi/essays/why-nothing-gets-done-around-here/)  authority, teams
+- [The Matrix Design Canvas](https://www.cpj.fyi/radar/the-matrix-design-canvas/)  structure, strategy
+- [Five Org Design Things N° 8](https://www.cpj.fyi/five-things/five-org-design-things-8/)  teams, structure
+- [Reimagining the marketing organization in the age of generative AI](https://www.cpj.fyi/essays/reimagining-the-marketing-organization-in-the-age-of-generative-ai/)  software, strategy
+- [How your org structure is leaving millions on the table](https://www.cpj.fyi/essays/how-your-org-structure-is-leaving-millions-on-the-table/)  time, teams
+- [Emergent Learning & Development: Guide to How and Why](https://www.cpj.fyi/essays/emergent-learning-development-guide-to-how-and-why/)  learning, teams
+- [Netflix, Democracy, and ~Operational Excellence](https://www.cpj.fyi/radar/netflix-democracy-and-operational-excellence/)  learning, structure
+- [Five Org Design Things N° 7](https://www.cpj.fyi/five-things/five-org-design-things-7/)  teams, software
+- [How Internal Capabilities Evolve](https://www.cpj.fyi/radar/how-internal-capabilities-evolve/)  strategy, structure
+- [Activist Presentations & Corporate Structure](https://www.cpj.fyi/radar/activist-presentations-corporate-structure/)  strategy, structure
+- [Undercurrent Story Forms](https://www.cpj.fyi/essays/undercurrent-story-forms/)  presentation, strategy
+- [Why Does DARPA Work?](https://www.cpj.fyi/essays/why-does-darpa-work/)  structure, learning
+- [Five Org Design Things N° 6](https://www.cpj.fyi/five-things/five-org-design-things-6/)  authority, teams
+- [Three Unexpected Practices for Better Productivity (Talk Deck/Video)](https://www.cpj.fyi/posts/three-practices-for-better-productivity-talk-deck-video/)  time, authority
+- [The Founding Flaw of Matrix Organizing](https://www.cpj.fyi/posts/the-founding-flaw-of-matrix-organizing/)  structure, authority
+- [Org Structure predicts Code Quality](https://www.cpj.fyi/radar/org-structure-predicts-code-quality/)  structure, teams
+- [Shopify's Meeting Diet](https://www.cpj.fyi/radar/shopify-meeting-diet/)  time, software
+- [Five Org Design Things N° 5](https://www.cpj.fyi/five-things/five-org-design-things-5/)  structure, strategy
+- [The Great Managerial Transfer](https://www.cpj.fyi/radar/the-great-managerial-transfer/)  teams, strategy
+- [Disruption is on Decline](https://www.cpj.fyi/essays/disruption-is-on-decline/)  teams, time
+- [The State of Teaming: Most are bad. Some are really, really good](https://www.cpj.fyi/essays/state-of-teaming-most-are-bad-some-are-really-really-good/)  teams, time
+- [Are.na's About Page](https://www.cpj.fyi/radar/are-nas-about-page/)  strategy, teams
+- [Skills Maturity Matrix + Organizational Pace Layers](https://www.cpj.fyi/radar/skills-maturity-matrix-organizational-pace-layers/)  structure, strategy
+- [Centralization (For Marketers)](https://www.cpj.fyi/essays/centralization-for-marketers/)  teams, structure
+- [Pace Layers for Organization](https://www.cpj.fyi/essays/pace-layers-for-organization/)  strategy, structure
+- [Use DICE instead of RACI](https://www.cpj.fyi/radar/use-dice-instead-of-raci/)  structure, authority
+- [Scheduling at Black Glass](https://www.cpj.fyi/radar/scheduling-at-black-glass/)  time, strategy
+- [Role-Based Team Structure](https://www.cpj.fyi/essays/role-based-team-structure/)  structure, teams
+- [Software for Scaled Organizing](https://www.cpj.fyi/radar/software-for-scaled-organizing/)  structure, teams
+- [The Trouble With Hierarchy](https://www.cpj.fyi/radar/the-trouble-with-hierarchy/)  teams, learning
+- [John Collison on Stripe's Org Design](https://www.cpj.fyi/radar/john-collison-on-stripes-org-design/)  teams, structure
+- [Less Strategy, More Structure](https://www.cpj.fyi/essays/less-strategy-more-structure/)  teams, strategy
+- [Five Org Design Things N° 4](https://www.cpj.fyi/five-things/five-org-design-things-4/)  software, structure
+- [Reframing Corporate Governance](https://www.cpj.fyi/radar/decentralized-orgs-justice/)  structure, authority
+- [Rethinking Dynamism](https://www.cpj.fyi/essays/rethinking-dynamism/)  structure, time
+- [NBX GP of Cross 2019](https://www.cpj.fyi/posts/nbx-gp-of-cross/)  time
+- [New Bike Day: Moots Psychlo-X](https://www.cpj.fyi/posts/new-bike-day-moots-psychlo-x/)  time, authority
+- [Onward!](https://www.cpj.fyi/essays/onward/)  teams, strategy
+- [Competitive Intensity, Business Models, and Distributed Authority](https://www.cpj.fyi/essays/competitive-intensity-business-models-and-distributed-authority/)  strategy, authority
+- [Moots Routt Build & Review](https://www.cpj.fyi/posts/moots-routt-build-review/)  learning, time
+- [Assessing Performance in Responsive Orgs](https://www.cpj.fyi/essays/marvin-weisbord-responsive-org/)  structure, learning
+- [The Trouble With Innovation](https://www.cpj.fyi/essays/the-trouble-with-innovation/)  teams, time
+- [The Waning](https://www.cpj.fyi/posts/the-waning/)  time
+- [New Bike Day: Garneau Steeple](https://www.cpj.fyi/posts/new-bike-day-garneau-steeple/)  learning, time
+- [Tested: Specialized Diverge Comp](https://www.cpj.fyi/posts/tested-specialized-d/)  time
+- [A Blood-Red Garneau A1](https://www.cpj.fyi/posts/a-blood-red-garneau-a1/)  time, teams
+- [What I Learned at Camp](https://www.cpj.fyi/posts/what-i-learned-at-camp/)  time, learning
+- [Cooperation & Discord](https://www.cpj.fyi/essays/cooperation-discord/)  teams, authority
+- [Creating The Conditions](https://www.cpj.fyi/posts/creating-the-conditions/)  teams, learning
+- [Small Experiments With Radical Intent](https://www.cpj.fyi/essays/small-experiments-with-radical-intent/)  teams, learning
+- [Change Activism](https://www.cpj.fyi/essays/change-activism/)  structure, learning
+- [Peeling Carrots](https://www.cpj.fyi/essays/peeling-carrots/)  structure, time
+- [On Organizational Learning for YCN](https://www.cpj.fyi/posts/on-organizational-learning-for-ycn/)  learning, structure
+- [Managing August’s Finances](https://www.cpj.fyi/essays/managing-augusts-finances/)  strategy, teams
+- [Bonuses At August](https://www.cpj.fyi/essays/bonuses-at-august/)  teams, strategy
+- [Ownership & Symmetry](https://www.cpj.fyi/essays/ownership-symmetry/)  authority, strategy
+- [August's Starter Governance Kernel](https://www.cpj.fyi/essays/augusts-starter-governance-kernel/)  authority, teams
+- [Type 2 Organizations](https://www.cpj.fyi/essays/type-2-organizations/)  authority, structure
+- [August’s Specific Public Benefit](https://www.cpj.fyi/essays/augusts-specific-public-benefit/)  learning, teams
+- [The New Model for Scaling a Company](https://www.cpj.fyi/essays/the-new-model-for-scaling-a-company/)  structure, authority
+- [Amazon & Achievement](https://www.cpj.fyi/essays/amazon-achievement/)  strategy, teams
+- [The Main Objective: Legitimacy](https://www.cpj.fyi/essays/the-main-objective-legitimacy/)  structure, time
+- [Open Undercurrent](https://www.cpj.fyi/essays/open-undercurrent/)  teams, structure
+- [The Organization Is Broken](https://www.cpj.fyi/essays/the-organization-is-broken/)  structure, authority
+- [Clarity Hurts](https://www.cpj.fyi/essays/clarity-hurts/)  structure, authority
+- [Show Up Whole](https://www.cpj.fyi/essays/show-up-whole/)  structure, time
+- [Scheduling at Undercurrent](https://www.cpj.fyi/essays/scheduling-at-undercurrent/)  teams, time
+- [Organizing Even Over Org Design](https://www.cpj.fyi/essays/organizing-even-over-org-design/)  structure, teams
+- [21 Rules for Lab Development](https://www.cpj.fyi/essays/21-rules-for-lab-development/)  time, structure
+- [Five Strategy Things N° 5](https://www.cpj.fyi/five-things/five-strategy-things-5/)  strategy, time
+- [Flattening](https://www.cpj.fyi/essays/flattening/)  authority, structure
+- [Five Org Design Things N° 3](https://www.cpj.fyi/five-things/five-org-design-things-3/)  teams, strategy
+- [Nine to One](https://www.cpj.fyi/essays/nine-to-one/)  software, authority
+- [New Governance Models](https://www.cpj.fyi/essays/new-governance-models/)  authority, structure
+- [Five Finance Things N° 1](https://www.cpj.fyi/five-things/five-finance-things-1/)  authority, strategy
+- [Five Org Design Things N° 2](https://www.cpj.fyi/five-things/five-org-design-things-2/)  software, teams
+- [Designing for Autonomy](https://www.cpj.fyi/posts/designing-for-autonomy/)  authority, structure
+- [Accountants & Retail Employees: Look Out](https://www.cpj.fyi/essays/accountants-retail-employees-look-out/)  software, learning
+- [Join the Revolution](https://www.cpj.fyi/essays/join-the-revolution/)  strategy, structure
+- [Four Holacracy Misses](https://www.cpj.fyi/essays/four-holacracy-misses/)  learning, structure
+- [Five Technology Things N° 1](https://www.cpj.fyi/five-things/five-technology-things-1/)  software, time
+- [Four Holacracy Keepers](https://www.cpj.fyi/essays/four-holacracy-keepers/)  authority, structure
+- [Core Protocols](https://www.cpj.fyi/essays/core-protocols/)  strategy, teams
+- [Five Org Design Things N° 1](https://www.cpj.fyi/five-things/five-org-design-things-1/)  software, learning
+- [Worse Is Better](https://www.cpj.fyi/essays/worse-is-better/)  software, time
+- [Five Practical Things N° 1](https://www.cpj.fyi/five-things/five-practical-things/)  time, strategy
+- [Five Strategy Things N° 4](https://www.cpj.fyi/five-things/five-strategy-things-4/)  strategy, software
+- [The Undercurrent Skills Maturity Matrix](https://www.cpj.fyi/essays/the-undercurrent-skills-maturity-matrix/)  structure, strategy (subscriber preview)
+- [Complex Good](https://www.cpj.fyi/essays/complex-brands-and-businesses/)  strategy, learning
+- [Forty Business Tips](https://www.cpj.fyi/essays/forty-business-tips/)  strategy, time
+- [Objection Criteria & Strategy Reviews](https://www.cpj.fyi/essays/objection-criteria-strategy-reviews/)  structure, authority
+- [Communicating Intent](https://www.cpj.fyi/essays/communicating-intent/)  structure, strategy
+- [On Advertising](https://www.cpj.fyi/radar/on-advertising/)  software, strategy
+- [On Resolution & Parameterization](https://www.cpj.fyi/essays/on-resolution-and-parameterization/)  software, strategy
+- [Aviation: Not Easy](https://www.cpj.fyi/essays/airlines-got-it-bad/)  time, authority
+- [The Awesome Science of Cheetos](https://www.cpj.fyi/essays/the-awesome-science-of-cheetos/)  time, strategy
+- [Five Strategy Things N° 3](https://www.cpj.fyi/five-things/five-strategy-things-3/)  time, strategy
+- [Commander's Intent](https://www.cpj.fyi/essays/commanders-intent/)  strategy, structure
+- [The Cook’s Economist: Functional Publishing Models](https://www.cpj.fyi/essays/the-cooks-economist-functional-publishing-models/)  strategy, software
+- [Boris Cube](https://www.cpj.fyi/radar/boris-cube/)  presentation, strategy
+- [Connectedness](https://www.cpj.fyi/radar/connectedness/)  teams, structure
+- [Redefining the Competitive Set](https://www.cpj.fyi/essays/redefining-the-competitive-set/)  strategy, software
+- [On Systems & Strategy](https://www.cpj.fyi/essays/strategy-and-systems/)  strategy, time
+- [Integrating Loyalty](https://www.cpj.fyi/essays/integrating-loyalty/)  strategy, software
+- [Building People](https://www.cpj.fyi/essays/building-people/)  time, strategy
+- [Skunkworks](https://www.cpj.fyi/radar/skunkworks/)  structure, authority
+- [Principles for Pattern Implementation](https://www.cpj.fyi/radar/principles-for-pattern-implementation/)  authority, structure
+- [Write Issue Trees](https://www.cpj.fyi/essays/issue-trees/)  strategy, presentation
+- [Krakatoa and Institutional Anxiety](https://www.cpj.fyi/essays/krakatoa-and-institutional-anxiety/)  time, software
+- [Make Things for People](https://www.cpj.fyi/radar/make-things-for-people/)  strategy, software
+- [Smaller is Better: Web 2.0 2010](https://www.cpj.fyi/posts/smaller-is-better-web-2-0/)  strategy, structure
+- [Five Strategy Things N° 2](https://www.cpj.fyi/five-things/five-strategy-things-2/)  software, strategy
+- [Five Strategy Things N° 1](https://www.cpj.fyi/five-things/five-strategy-things-1/)  time, strategy
+- [Brand Definition & Flexibility - Skype's Brand Book](https://www.cpj.fyi/posts/brand-definition-flexibility-skypes-brand-book/)  strategy, teams
+- [The Social Web and B2B Marketing](https://www.cpj.fyi/essays/some-thoughts-on-social-stuff-and-b2b-marketing/)  software, strategy
+- [On Super-Users and Self-Selecting Networks](https://www.cpj.fyi/essays/on-super-users-and-self-selecting-networks/)  software, strategy
+- [Narrative Suspense and Your Boring Site](https://www.cpj.fyi/essays/narrative-suspense-and-your-boring-site/)  strategy, software
+- [Enough Brand-Jabber Already](https://www.cpj.fyi/essays/enough-brand-jabber-already/)  strategy, software
+- [Knowing the Tools](https://www.cpj.fyi/essays/knowing-the-tools/)  software, time
+- [Living Your Life Online](https://www.cpj.fyi/essays/living-your-life-online/)  software, time
+- [On Interfaces](https://www.cpj.fyi/essays/on-interfaces/)  software, time
+- [On doing digital](https://www.cpj.fyi/essays/on-doing-digital/)  software, strategy
+- [On Stickiness](https://www.cpj.fyi/essays/on-stickiness/)  strategy, learning
+- [Finding and distributing meaning](https://www.cpj.fyi/essays/finding-and-distributing-meaning/)  strategy
+- [The Success of the Nike Brand, a History](https://www.cpj.fyi/essays/the-success-of-the-nike-brand-a-history/)  strategy, time
+- [UNIQLO](https://www.cpj.fyi/essays/uniqlo/)  strategy, time
+- [Facebook, or, Life on the Web](https://www.cpj.fyi/radar/facebook-or-life-on-the-web/)  software, strategy
+- [Identity, Brands and the Next Generation](https://www.cpj.fyi/essays/identity-brands-and-marketing-30/)  strategy, authority
+- [Collaboration & Engagement](https://www.cpj.fyi/essays/collaboration-engagement/)  strategy, teams
+- [Creating power](https://www.cpj.fyi/essays/36/)  authority, strategy
+- [Initially, on identity](https://www.cpj.fyi/essays/initially-on-identity/)  strategy, learning
+- [This is not an ad](https://www.cpj.fyi/essays/this-is-not-an-ad/)  strategy, authority
+- [Seduction, Power, and "Cool"](https://www.cpj.fyi/essays/seduction-power-and-cool-2/)  strategy, authority
+- [Seduction, Power, and "Cool"](https://www.cpj.fyi/essays/seduction-power-and-cool/)  strategy, authority
+- [First Post](https://www.cpj.fyi/essays/first-post/)

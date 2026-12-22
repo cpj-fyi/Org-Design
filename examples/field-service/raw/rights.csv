@@ -1,0 +1,6 @@
+choice,team,source
+east_route,Dispatch,C1
+west_route,Dispatch,C1
+overflow,Dispatch,C1
+safety,Ops,C2
+east_budget,Dispatch,C3

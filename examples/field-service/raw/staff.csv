@@ -1,0 +1,11 @@
+person,team,manager,family,fte100,cost
+01,Ops,,executive,100,160000
+02,Dispatch,01,manager,100,110000
+03,East,01,manager,100,110000
+04,West,01,manager,100,110000
+05,Dispatch,02,scheduler,100,80000
+06,Dispatch,02,scheduler,100,80000
+07,East,03,technician,100,75000
+08,East,03,technician,100,75000
+09,West,04,technician,100,75000
+10,West,04,technician,50,37500

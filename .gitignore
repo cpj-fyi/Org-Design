@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.sqlite
+*.sqlite-*
+
+# Local outputs and project inputs
+/dist/
+/private/
+/outputs/
+/outcomes-data/
+/interview-notes/
+/role-definitions/
+/identified-problems/
+/solutions/
+/benchmarks/
+/recommendation.md
+.env
+.env.*
+*.sqlite3
+*.db
+.DS_Store

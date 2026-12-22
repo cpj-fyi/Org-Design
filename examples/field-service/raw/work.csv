@@ -1,0 +1,13 @@
+worker,work,units
+A,management,100
+B,management,100
+C,management,100
+D,management,100
+E,routing,80
+E,training,20
+F,routing,80
+F,training,20
+G,repair,100
+H,repair,100
+I,repair,100
+J,repair,50

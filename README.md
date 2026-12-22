@@ -1,192 +1,70 @@
-# Org Design Skill for Claude Code
+# Org design
 
-A Claude Code skill that analyzes organizational design inputs and produces actionable recommendations. You bring the workspace with your research; Claude synthesizes it into a recommendation.
+Help people get better at organizing themselves. Understand what they’re trying to accomplish, how they’ve arranged their work, and what they might want to do that they can’t do today. Leave them better equipped to recognize when those arrangements need to change, and able to change them.
 
-## How It Works
+This skill helps a team lead or an org designer investigate how work moves, compare ways to organize it and make the case for a change. It works with a conversation, a folder of research or company exports. No database, paid data service or multi-agent setup required.
 
-```
-You populate workspace folders    →    Claude reads & analyzes    →    Claude writes recommendation.md
-     (inputs)                              (synthesis)                      (output)
-```
+## Learn the method
 
-1. **You gather inputs** — Interview stakeholders, collect metrics, research benchmarks, document problems you've observed
-2. **You organize into workspace folders** — Put each input in the appropriate folder
-3. **Claude analyzes** — Reads all inputs, triangulates findings, identifies root causes
-4. **Claude produces recommendation.md** — A structured recommendation document with full traceability to your inputs
+Use the [field guide](references/field-guide.md) to study a success, a setback or a proposed service. Read [the replay](examples/field-service/replay.md) to see how a recommendation changes when a single assumption changes. Use [Show the work](references/show-the-work.md) to present the same evidence to a sponsor or a team. The [writing index](references/writing-index.md) links back to the published archive.
 
-## Workspace Structure
+## Follow a design decision from evidence to the meeting
 
-Bring a workspace with some or all of these folders populated:
+Start with [Relay Repair](examples/field-service/brief.md). Two regions promise repairs within 24 hours. Dispatch gets paid to save miles. Before reading the answer, decide who should control tomorrow’s van.
 
-```
-your-workspace/
-├── benchmarks/           # External examples you've researched
-│   └── *.md
-├── interview-notes/      # Notes from stakeholder conversations
-│   └── {person-name}.md
-├── identified-problems/  # Issues you've already spotted
-│   └── *.md
-├── role-definitions/     # Current roles in the org
-│   └── *.md
-├── solutions/            # Interventions you're considering
-│   └── *.md
-├── outputs/              # What the group produces
-│   └── *.md
-├── outcomes-data/        # Metrics and analytics
-│   └── *.csv
-└── recommendation.md     # ← CLAUDE CREATES THIS
-```
+1. Examine the raw exports and the [ten design opinions](references/judgment.md). Which opinion favors a common service? Which would put a scheduler in the region?
+2. Follow the [database guide](references/database.md) to compare four proposals against one April roster. Try removing a constraint and rerun the comparison.
+3. Read the [recommendation](examples/field-service/recommendation.md) and open [decision.html](examples/field-service/decision.html) locally. Choose Present to reduce detail. The arrow keys advance and Escape returns to reading.
+4. Change the premise. Suppose Dispatch gives East a binding right to schedule its van, protects the scheduler’s time and drops the mileage veto. What would moving the reporting line still accomplish?
 
-Not every folder needs content. Work with what you have — Claude will note gaps and work with available inputs.
+The [evaluation kit](evals/README.md) sets up a blind, paired comparison across 26 short cases. The [project record](references/project.md) shows how to handle changing evidence and decisions.
 
-## Input Folders
+## Try it in ten minutes
 
-| Folder | What to Put Here | Example Files |
-|--------|------------------|---------------|
-| `benchmarks/` | How other companies solved similar problems, industry patterns, research | `spotify-squads.md`, `amazon-two-pizza.md` |
-| `interview-notes/` | Raw notes from conversations with stakeholders (one file per person) | `sarah-chen.md`, `marcus-johnson.md` |
-| `identified-problems/` | Issues you've already identified or suspect | `decision-paralysis.md`, `handoff-failures.md` |
-| `role-definitions/` | Current role descriptions in the org being analyzed | `tech-lead.md`, `product-manager.md` |
-| `solutions/` | Interventions you're already considering | `add-tpm-role.md`, `restructure-pods.md` |
-| `outputs/` | What this team/org produces (products, services, deliverables) | `api-platform.md`, `customer-reports.md` |
-| `outcomes-data/` | Quantitative data: business metrics, people analytics, operational data | `turnover.csv`, `cycle-time.csv` |
+Give your assistant [the skill](SKILL.md) and [this fictional case](examples/returns/evidence.md). For a blind run, keep the worked answer outside the assistant's context.
 
-## Output: recommendation.md
+> Our director wants to move an analyst to Service. Reconstruct the last two refunds. Tell me what the move would fix, what it would break and what you'd do on Monday.
 
-Claude produces a structured recommendation document:
+Compare the answer with [the recommendation](examples/returns/recommendation.md). Look especially at why one ticket could be closed while the customer was still waiting, and what happened to audit capacity. Then try changing the audit floor. Which part of the argument survives?
 
-- **Executive Summary** — Key findings, primary recommendation, expected impact
-- **Current State Assessment** — What the org produces, how it's structured, what the data shows
-- **Diagnosis** — Validated problems, newly identified problems, root cause analysis
-- **Options Considered** — Multiple options evaluated (including any from your `solutions/` folder)
-- **Recommendation** — Primary recommendation, implementation approach, success metrics, risks
-- **Appendix** — Evidence summary with links to source files, benchmark applicability
+## Use it on your own work
 
-Every claim traces back to evidence in your workspace files.
+Keep real work in a separate, approved workspace. The examples here are fictional. Remove identifying details before sharing examples. Never commit employee records, client material or generated recommendations.
 
-## Installation
+### ChatGPT and Claude
 
-1. Clone this repo:
-   ```bash
-   git clone https://github.com/cpj-fyi/Org-Design.git
-   ```
+For a quick start in either chat, attach [SKILL.md](SKILL.md) or paste its contents. Try this prompt.
 
-2. Copy to your Claude Code skills directory:
-   ```bash
-   mkdir -p ~/.claude/skills/org-design
-   cp -r Org-Design/* ~/.claude/skills/org-design/
-   ```
+> Use the attached org-design instructions. We can now deliver every weekday and want to add Saturdays. Help us decide what has to change. Work from this message alone, label assumptions and answer here.
 
-3. The skill activates when you discuss org design topics.
+For the full method, use the same skill folder in both products. From a clean checkout, run `python3 scripts/package.py` to build `dist/org-design.zip` and `dist/org-design-chat.md`. The ZIP keeps the skill, supporting references, two calculators and fictional examples together. The Markdown edition gathers the instructions and guidance into one file for chats without skill installation. Review the files before uploading.
 
-## Usage
+- **[ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)** — If uploads are enabled, open Skills, choose Add and upload the skill from your computer. Otherwise attach the Markdown edition to a chat and ask ChatGPT to use it.
+- **[Claude](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills)** — If custom skills are enabled, upload the ZIP in Skills and enable it. Otherwise attach the same Markdown edition and ask Claude to use it.
+- **Local agents** — Extract the folder into the agent’s skills directory. The entry point is `org-design/SKILL.md`. Keep resources beside it. A GitHub source archive uses a different folder name.
 
-Navigate to your workspace folder and ask Claude to analyze:
+Test both with the prompt above. Look for a concrete Saturday job, an assumption to check and a way for the weekend crew to revise the arrangement. No incident report, code execution or disk access should be necessary.
 
-```
-cd ~/projects/platform-team-reorg
+### Other prompts
 
-"Analyze this org design workspace and create a recommendation"
+- **Start small.** “My team needs three approvals to change a price. Help me investigate the last one. Ask one question at a time.”
+- **Compare designs.** “Use this roster, roadmap and decision log. What changes if each region owns its targets but pricing stays central? Show me which numbers you can't reconcile.”
+- **Redesign for AI.** “If a model drafts every claim response, who handles exceptions, what do we stop doing and how do junior staff learn?”
+- **Make the case.** “Build the reader deck for the COO, then the live version for a ten-minute decision. Show the strongest argument against us.”
 
-"Read through the inputs and tell me what you see before writing the recommendation"
+Existing workspaces with outputs/, outcomes-data/, interview-notes/, role-definitions/, identified-problems/, solutions/ and benchmarks/ still work. Ask for a full analysis to get recommendation.md. Every folder is optional.
 
-"Focus especially on the coordination problems mentioned in the interviews"
+## Check the numbers
+
+From this repository, with Python 3.9+ and no dependencies, run
+
+```sh
+python3 scripts/compare.py examples/returns/model.json
+python3 -m unittest discover -s tests -v
 ```
 
-## Input File Suggestions
-
-You can structure your input files however works for you, but here are suggested formats:
-
-### Interview Notes (`interview-notes/sarah-chen.md`)
-```markdown
-# Sarah Chen
-
-**Role**: Senior Product Manager
-**Date**: 2024-01-15
-
-## Current State
-How they describe how things work...
-
-## Pain Points
-What frustrates them...
-
-## What Good Looks Like
-Their vision of success...
-
-## Key Quotes
-"We spend more time in meetings about the work than doing the work..."
-```
-
-### Identified Problems (`identified-problems/decision-paralysis.md`)
-```markdown
-# Decision Paralysis
-
-## Symptoms
-- Product decisions require 5+ stakeholder sign-offs
-- Average time from proposal to decision: 3 weeks
-
-## Evidence
-- Mentioned by Sarah Chen, Marcus Johnson, Lisa Park
-- Decision log shows 47% of decisions reopened at least once
-
-## Suspected Root Cause
-Unclear decision rights; no single owner for product direction
-```
-
-### Benchmarks (`benchmarks/spotify-squads.md`)
-```markdown
-# Spotify Squad Model
-
-## Context
-~2012-2015, engineering org of 250+
-
-## Structure
-Autonomous squads (6-12 people), tribes, chapters, guilds
-
-## What Worked
-Team autonomy, fast shipping, strong engineering culture
-
-## Limitations
-Coordination overhead, worked better in early days
-
-## Applicability
-Good for: autonomous feature teams. Poor fit for: heavy platform dependencies
-```
-
-### Outcomes Data (`outcomes-data/cycle-time.csv`)
-```csv
-team,q1_2023,q2_2023,q3_2023,q4_2023
-platform,14,18,22,25
-product-a,8,9,8,10
-product-b,12,11,14,16
-```
-
-## What's Included
-
-### Skill Definition
-- Workspace input/output model
-- Reading order and synthesis process
-- Recommendation document template
-- Core org design frameworks
-
-### Reference Patterns
-- **Structural Patterns** (`references/structural-patterns.md`): Team topologies, coordination mechanisms, decision frameworks, role design
-- **Diagnostic Patterns** (`references/diagnostic-patterns.md`): Accountability dysfunctions, coordination dysfunctions, decision dysfunctions, growth dysfunctions
-
-## The Framework
-
-The skill integrates two traditions of organizational design:
-
-**Structuralist** — The formal architecture: reporting lines, team boundaries, role definitions, decision rights, information flows
-
-**Mutualist** — The human dynamics: culture, trust, psychological safety, team dynamics, development
-
-Structure without culture creates bureaucracy. Culture without structure creates chaos. Effective recommendations address both.
-
-## Contributing
-
-Found a pattern that's missing? Have a better framework? PRs welcome.
+The [company model guide](references/company-model.md) explains reconciliation and the limits of the fixed-roster calculator. The [design guide](references/design-moves.md) covers decision rights, competing priorities and transition rehearsals. The [deck guide](references/executive-argument.md) includes a worked storyline. Use the [practice cases](tests/practice.md) to evaluate judgment separately from arithmetic.
 
 ## License
 
-MIT — use freely, attribution appreciated.
+MIT

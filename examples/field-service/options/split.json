@@ -1,0 +1,1 @@
+{"reason":"Move both schedulers into the regions and dedicate all their time to routing.","staff":{"06":{"team":"West","manager":"04"}},"rights":{"west_route":"West"},"work":{"05":{"routing":100},"06":{"routing":100}}}
